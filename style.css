@@ -1,0 +1,51 @@
+body {
+    background-color: lightgrey;
+}
+ 
+.MichalLampejo{
+    width: 520px;
+    height: auto;
+    margin-left: 90px;
+
+}
+.menu ul{
+  list-style-type: none;
+  width: 100%;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  align-items: flex-end;
+  border-bottom: 2px solid black;
+}
+
+.menu ul a{
+  display: block;
+  padding: 10px 60px;
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-size: 15px;
+}
+
+.menu ul a:hover {
+  background-color: beige;
+}
+
+.web{
+  display: flex;
+  align-items: flex-start;
+  margin-top: -100px;
+  
+}
+
+.Name {
+  display: flex;
+  margin-top: 300px;
+  color: rgb(221, 95, 156);
+  font-family:"Papyrus" ;
+}
+.Text {
+  display: flex;
+  flex-direction: column;
+  margin-left: 60px;
+
+}
